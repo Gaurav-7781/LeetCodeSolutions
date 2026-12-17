@@ -356,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0682-baseball-game](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0856-score-of-parentheses) |
@@ -461,4 +462,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0175-combine-two-tables](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0175-combine-two-tables) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/1757-recyclable-and-low-fat-products) |
+## Tree
+|  |
+| ------- |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0589-n-ary-tree-preorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0589-n-ary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
