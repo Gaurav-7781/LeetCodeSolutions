@@ -217,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0728-self-dividing-numbers) |
@@ -466,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/2396-strictly-palindromic-number) |
 ## Queue
 |  |
