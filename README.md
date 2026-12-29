@@ -489,6 +489,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0175-combine-two-tables](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0175-combine-two-tables) |
 | [0182-duplicate-emails](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0183-customers-who-never-order) |
+| [0627-swap-sex-of-employees](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/0627-swap-sex-of-employees) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Gaurav-7781/LeetCodeSolutions/tree/master/1757-recyclable-and-low-fat-products) |
 ## Tree
 |  |
